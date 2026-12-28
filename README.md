@@ -15,31 +15,20 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML5" title="HTML5" />&nbsp;
   <img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS3" title="CSS3" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=tailwind" height="48" alt="Tailwind CSS" title="Tailwind CSS" />&nbsp;
   <img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript" title="JavaScript" />&nbsp;
   <img src="https://skillicons.dev/icons?i=vue" height="48" alt="Vue.js" title="Vue.js" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=flutter" height="48" alt="Flutter" title="Flutter" />&nbsp;
   <img src="https://skillicons.dev/icons?i=php" height="48" alt="PHP" title="PHP" />&nbsp;
   <img src="https://skillicons.dev/icons?i=laravel" height="48" alt="Laravel" title="Laravel" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js" title="Node.js" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=express" height="48" alt="Express.js" title="Express.js" />
+  <img src="https://skillicons.dev/icons?i=nodejs" height="48" alt="Node.js" title="Node.js" />
 </p>
 
 <p align="left">
+  <img src="https://skillicons.dev/icons?i=express" height="48" alt="Express.js" title="Express.js" />&nbsp;
   <img src="https://skillicons.dev/icons?i=prisma" height="48" alt="Prisma ORM" title="Prisma ORM" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL" title="MySQL" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" title="Python" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=figma" height="48" alt="Figma" title="Figma" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="Visual Studio Code" title="Visual Studio Code" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git" />&nbsp;
-  <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" title="GitHub" />
-</p>
+  <img src="
 
-<p align="left">
-  <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" title="Power BI" />&nbsp;
-  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Microsoft Excel" title="Microsoft Excel" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg" height="48" alt="Quasar" title="Quasar" />&nbsp;
-  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" alt="Draw.io" title="Draw.io" />&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" height="48" alt="Canva" title="Canva" />
-</p>
 
 
 ---
