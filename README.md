@@ -50,7 +50,7 @@
   [Perancangan prototipe UI/UX (Figma)](https://www.figma.com/design/lnlviyEE43Iz6fT7riA3cF/MBKM-DISKOMINFOTIK?node-id=0-1&m=dev&t=qX0Z3kZegsUDVw3f-1)
   | [Dashboard harga pangan SIAGABAPOK (Power BI)](https://github.com/esterbln/powerbi-dashboard-harga-pangan-bandar-lampung)
 - **[Sistem Informasi Pengelolaan & Audit Stok — Toko Andre Jaya Ban](https://github.com/esterbln/ajb-inventory-showcase)**  
-  Sistem inventaris *perpetual* dan audit stok multi-cabang (Laravel, WebSockets, MySQL). Evaluasi penggunaan menunjukkan peningkatan akurasi pencatatan data sebesar **60% (pemilik)** dan **40% (admin cabang)**.
+  Sistem inventaris *perpetual* dan audit stok multi-cabang (Laravel, WebSockets, MySQL). Evaluasi penggunaan menunjukkan peningkatan akurasi pencatatan data sebesar 60% (pemilik) dan 40% (admin cabang).
 - **[Dashboard Presensi Dosen — Power BI](https://github.com/esterbln/Dashboard-Presensi-Dosen-PowerBI)**  
   Dashboard interaktif berbasis OLAP di Power BI untuk memantau pola dan rekapan presensi dosen Program Studi Sistem Informasi, FIK Universitas Bandar Lampung.
 - **[Penjualan Motor Frontend](https://github.com/esterbln/penjualan-motor-frontend)**  
