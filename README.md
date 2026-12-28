@@ -14,9 +14,6 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,nodejs,mysql,vue,python,figma,vscode,git,github&perline=7" alt="Tech Stack" />
-</p>
-
-<p align="left">
   <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" title="Power BI" />
   <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Microsoft Excel" title="Microsoft Excel" />
   <img src="https://cdn.simpleicons.org/laravel/FF2D20" height="48" alt="Laravel Reverb" title="Laravel Reverb" />
