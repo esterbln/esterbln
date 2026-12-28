@@ -13,18 +13,18 @@
 ### Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,nodejs,mysql,vue,python,figma,git,github&perline=12" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,nodejs,mysql,vue,python,figma,vscode,git,github&perline=7" alt="Tech Stack" />
 </p>
 
 <p align="left">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
   <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge" alt="Microsoft Excel" />
-  <img src="https://img.shields.io/badge/Looker_Studio-4285F4?style=for-the-badge" alt="Looker Studio" />
   <img src="https://img.shields.io/badge/Laravel_Reverb-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel Reverb" />
   <img src="https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge" alt="Quasar" />
   <img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge" alt="Draw.io" />
   <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
 </p>
+
 
 
 ---
