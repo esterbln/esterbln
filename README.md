@@ -29,7 +29,8 @@
 ### Proyek Unggulan
 
 - **[Magang MBKM — Diskominfotik Provinsi Lampung (Bidang TKPBE)](https://lnkd.in/p/gKxP4B8p)**  
-  Perancangan prototipe UI/UX (Figma) (https://www.figma.com/design/lnlviyEE43Iz6fT7riA3cF/MBKM-DISKOMINFOTIK?node-id=0-1&m=dev&t=qX0Z3kZegsUDVw3f-1) dan diagram UML untuk super app **LampungIn**, dashboard harga pangan **SIAGABAPOK** (Power BI) (https://github.com/esterbln/powerbi-dashboard-harga-pangan-bandar-lampung), serta dokumentasi layanan TIK (Email ASN & Tanda Tangan Digital).
+  [Perancangan prototipe UI/UX (Figma)](https://www.figma.com/design/lnlviyEE43Iz6fT7riA3cF/MBKM-DISKOMINFOTIK?node-id=0-1&m=dev&t=qX0Z3kZegsUDVw3f-1)
+  [Dashboard harga pangan **SIAGABAPOK** (Power BI)](https://github.com/esterbln/powerbi-dashboard-harga-pangan-bandar-lampung)
 - **[Sistem Informasi Pengelolaan & Audit Stok — Toko Andre Jaya Ban](https://github.com/esterbln/ajb-inventory-showcase)**  
   Sistem inventaris *perpetual* dan audit stok multi-cabang (Laravel, WebSockets, MySQL). Evaluasi penggunaan menunjukkan peningkatan akurasi pencatatan data sebesar **60% (pemilik)** dan **40% (admin cabang)**.
 - **[Dashboard Presensi Dosen — Power BI](https://github.com/esterbln/Dashboard-Presensi-Dosen-PowerBI)**  
