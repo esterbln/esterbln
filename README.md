@@ -14,38 +14,41 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,nodejs,mysql,vue,python,figma,vscode,git,github&perline=7" alt="Tech Stack" />
-  <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" title="Power BI" />
-  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Microsoft Excel" title="Microsoft Excel" />
-  <img src="https://cdn.simpleicons.org/laravel/FF2D20" height="48" alt="Laravel Reverb" title="Laravel Reverb" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg" height="48" alt="Quasar" title="Quasar" />
-  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" alt="Draw.io" title="Draw.io" />
+</p>
+
+<p align="left">
+  <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" title="Power BI" />&nbsp;
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Microsoft Excel" title="Microsoft Excel" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg" height="48" alt="Quasar" title="Quasar" />&nbsp;
+  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" alt="Draw.io" title="Draw.io" />&nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" height="48" alt="Canva" title="Canva" />
 </p>
 
-
-
-
 ---
 
-### Statistik GitHub
+### Proyek Unggulan
 
-<p align="left">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=esterbln&show_icons=true&theme=tokyonight&hide_border=true" alt="Statistik GitHub Ester" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=esterbln&layout=compact&theme=tokyonight&hide_border=true" alt="Bahasa yang Paling Sering Digunakan" />
-</p>
+- **[Sistem Informasi Pengelolaan & Audit Stok — Toko Andre Jaya Ban](https://github.com/esterbln/ajb-inventory-showcase)**  
+  Sistem inventaris *perpetual* dan audit stok multi-cabang (Laravel, WebSockets, MySQL). Evaluasi penggunaan menunjukkan peningkatan akurasi pencatatan data sebesar **60% (pemilik)** dan **40% (admin cabang)**.
+- **[Dashboard Presensi Dosen — Power BI](https://github.com/esterbln/Dashboard-Presensi-Dosen-PowerBI)**  
+  Dashboard interaktif berbasis OLAP di Power BI untuk memantau pola dan rekapan presensi dosen Program Studi Sistem Informasi, FIK Universitas Bandar Lampung.
+- **[Penjualan Motor Frontend](https://github.com/esterbln/penjualan-motor-frontend)**  
+  Aplikasi web penjualan motor (halaman admin & user) menggunakan Vue 3 dan Quasar yang terhubung dengan `penjualan-motor-api`.
+- **Magang MBKM — Diskominfotik Provinsi Lampung (Bidang TKPBE)**  
+  Perancangan prototipe UI/UX (Figma) dan diagram UML untuk super app **LampungIn**, dashboard harga pangan **SIAGABAPOK** (Power BI), serta dokumentasi layanan TIK (Email ASN & Tanda Tangan Digital).
 
 ---
 
 ### Mari Terhubung & Berkolaborasi
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/ester-belen-wijaya-857951233/" target="_blank">
+  <a href="https://www.linkedin.com/in/ester-belen-wijaya-857951233/">
     <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://www.youtube.com/@elenwj_" target="_blank">
+  <a href="https://www.youtube.com/@elenwj_">
     <img src="https://img.shields.io/badge/YOUTUBE-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-  <a href="strbelenw@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
+  <a href="mailto:strbelenw@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
