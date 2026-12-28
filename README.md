@@ -13,7 +13,7 @@
 ### Tech Stack & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,laravel,nodejs,mysql,vue,python,figma,vscode,git,github&perline=7" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,vue,php,laravel,nodejs,express,prisma,mysql,python,figma,vscode,git,github&perline=8" alt="Tech Stack" />
 </p>
 
 <p align="left">
