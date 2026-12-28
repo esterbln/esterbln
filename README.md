@@ -17,13 +17,14 @@
 </p>
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge" alt="Power BI" />
-  <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge" alt="Microsoft Excel" />
-  <img src="https://img.shields.io/badge/Laravel_Reverb-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel Reverb" />
-  <img src="https://img.shields.io/badge/Quasar-1976D2?style=for-the-badge" alt="Quasar" />
-  <img src="https://img.shields.io/badge/Draw.io-F08705?style=for-the-badge" alt="Draw.io" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva" />
+  <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" title="Power BI" />
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Microsoft Excel" title="Microsoft Excel" />
+  <img src="https://cdn.simpleicons.org/laravel/FF2D20" height="48" alt="Laravel Reverb" title="Laravel Reverb" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg" height="48" alt="Quasar" title="Quasar" />
+  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" alt="Draw.io" title="Draw.io" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" height="48" alt="Canva" title="Canva" />
 </p>
+
 
 
 
