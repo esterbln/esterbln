@@ -27,9 +27,23 @@
 <p align="left">
   <img src="https://skillicons.dev/icons?i=express" height="48" alt="Express.js" title="Express.js" />&nbsp;
   <img src="https://skillicons.dev/icons?i=prisma" height="48" alt="Prisma ORM" title="Prisma ORM" />&nbsp;
-  <img src="
+  <img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL" title="MySQL" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=python" height="48" alt="Python" title="Python" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=npm" height="48" alt="npm" title="npm" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=figma" height="48" alt="Figma" title="Figma" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=vscode" height="48" alt="Visual Studio Code" title="Visual Studio Code" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=git" height="48" alt="Git" title="Git" />&nbsp;
+  <img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub" title="GitHub" />
+</p>
 
-
+<p align="left">
+  <img src="https://img.icons8.com/color/48/power-bi.png" height="48" alt="Power BI" title="Power BI" />&nbsp;
+  <img src="https://img.icons8.com/color/48/microsoft-excel-2019.png" height="48" alt="Microsoft Excel" title="Microsoft Excel" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/quasar/quasar-original.svg" height="48" alt="Quasar" title="Quasar" />&nbsp;
+  <img src="https://cdn.simpleicons.org/laragon/0E83CD" height="48" alt="Laragon" title="Laragon" />&nbsp;
+  <img src="https://cdn.simpleicons.org/diagramsdotnet/F08705" height="48" alt="Draw.io" title="Draw.io" />&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/canva/canva-original.svg" height="48" alt="Canva" title="Canva" />
+</p>
 
 ---
 
