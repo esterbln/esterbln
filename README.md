@@ -48,7 +48,7 @@
   | [Dashboard harga pangan SIAGABAPOK (Power BI)](https://github.com/esterbln/powerbi-dashboard-harga-pangan-bandar-lampung)
 - **[Sistem Informasi Pengelolaan & Audit Stok — Toko Andre Jaya Ban](https://github.com/esterbln/ajb-inventory-showcase)**  
   Sistem inventaris *perpetual* dan audit stok multi-cabang (Laravel, WebSockets, MySQL). Evaluasi penggunaan menunjukkan peningkatan akurasi pencatatan data sebesar 60% (pemilik) dan 40% (admin cabang).
-- **[Dashboard Presensi Dosen — Power BI](https://github.com/esterbln/Dashboard-Presensi-Dosen-PowerBI)**  
+- **[Dashboard Presensi Dosen](https://github.com/esterbln/Dashboard-Presensi-Dosen-PowerBI)**  
   Dashboard interaktif berbasis OLAP di Power BI untuk memantau pola dan rekapan presensi dosen Universitas Bandar Lampung.
 - **[Penjualan Motor Frontend](https://github.com/esterbln/penjualan-motor-frontend)**  
   Aplikasi web penjualan motor (halaman admin & user) menggunakan Vue 3 dan Quasar yang terhubung dengan `penjualan-motor-api`.
