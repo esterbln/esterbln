@@ -28,14 +28,14 @@
 
 ### Proyek Unggulan
 
+- **[Magang MBKM — Diskominfotik Provinsi Lampung (Bidang TKPBE)](https://lnkd.in/p/gKxP4B8p)**  
+  Perancangan prototipe UI/UX (Figma) (https://www.figma.com/design/lnlviyEE43Iz6fT7riA3cF/MBKM-DISKOMINFOTIK?node-id=0-1&m=dev&t=qX0Z3kZegsUDVw3f-1) dan diagram UML untuk super app **LampungIn**, dashboard harga pangan **SIAGABAPOK** (Power BI) (https://github.com/esterbln/powerbi-dashboard-harga-pangan-bandar-lampung), serta dokumentasi layanan TIK (Email ASN & Tanda Tangan Digital).
 - **[Sistem Informasi Pengelolaan & Audit Stok — Toko Andre Jaya Ban](https://github.com/esterbln/ajb-inventory-showcase)**  
   Sistem inventaris *perpetual* dan audit stok multi-cabang (Laravel, WebSockets, MySQL). Evaluasi penggunaan menunjukkan peningkatan akurasi pencatatan data sebesar **60% (pemilik)** dan **40% (admin cabang)**.
 - **[Dashboard Presensi Dosen — Power BI](https://github.com/esterbln/Dashboard-Presensi-Dosen-PowerBI)**  
   Dashboard interaktif berbasis OLAP di Power BI untuk memantau pola dan rekapan presensi dosen Program Studi Sistem Informasi, FIK Universitas Bandar Lampung.
 - **[Penjualan Motor Frontend](https://github.com/esterbln/penjualan-motor-frontend)**  
   Aplikasi web penjualan motor (halaman admin & user) menggunakan Vue 3 dan Quasar yang terhubung dengan `penjualan-motor-api`.
-- **Magang MBKM — Diskominfotik Provinsi Lampung (Bidang TKPBE)**  
-  Perancangan prototipe UI/UX (Figma) dan diagram UML untuk super app **LampungIn**, dashboard harga pangan **SIAGABAPOK** (Power BI), serta dokumentasi layanan TIK (Email ASN & Tanda Tangan Digital).
 
 ---
 
